@@ -1,3 +1,5 @@
- Welcome!
+# Welcome!
 
-Reach out to developers `[Developers](https://github.com/Nielscolmancmd/Labo4/wiki/Developers)`.
+Reach out to our [developers](Developers) here.
+
+This project is licensed under the [Apache v2 license](https://www.apache.org/licenses/LICENSE-2.0.txt).
